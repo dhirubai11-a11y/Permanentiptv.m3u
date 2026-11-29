@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/pzgorq.png" group-title="Free", Green Gold TV
 https://vglivessai.akamaized.net/eu/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/675a37e5-f517-434e-adae-d25ae1706340/playlist.m3u8?hdnts=st=1795959822~exp=1795981422~acl=!*/eu/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/675a37e5-f517-434e-adae-d25ae1706340/*!/payload/yupptvott_61_-1_793485a8-b2d4-cf38-b359-a8e4c424daee_IN_2409:40d4:107e:df39:3128:4224:18c:39a4_yupptv_1_channel_7120_-1/*~data=yupptvott_61_-1_793485a8-b2d4-cf38-b359-a8e4c424daee_IN_2409:40d4:107e:df39:3128:4224:18c:39a4_yupptv_1_channel_7120_-1~hmac=73358321ccb0fdd2a14d48af160c3786c07c3befd0021c555e40141b4a70b77a&ads.content_custom_3_param=yuppfastindia&ads.ip=2409:40d4:107e:df39:3128:4224:18c:39a4&did=793485a8-b2d4-cf38-b359-a8e4c424daee&ads.app_store_url=&ads.network_name=yupptv&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=KIDS&ads.content_custom_1_param=&ads.channel=7120&ads.channel_name=GreenGoldTVIndia&ads.language=HIN&content_custom_2_param=fusion-mobilebrowser&ads.user=0&ads.ua=Mozilla/5.0(Linux;Android14;23043RP34IBuild/UKQ1.240624.001;wv)AppleWebKit/537.36(KHTML,likeGecko)Version/4.0Chrome/157.0.8103.50Safari/537.36
 
-#EXTINF:-1 tvg-name="Adhyatma TV" group-title="Spiritual",Adhyatma TV
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDhpAf8CZru69A3Jytg0T-Z78OnL6SbOja752sOKHOBA&s=10" group-title="Spiritual",Adhyatma TV
 https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aastha_Tamil.png" group-title="Religious",Aastha Gujarati (576p)
