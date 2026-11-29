@@ -1,0 +1,24 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Adhyatma TV" group-title="Spiritual",Adhyatma TV
+https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8
+
+#EXTINF:-1 tvg-name="Aastha" group-title="Spiritual",Aastha
+https://mumbai-edge.smartplaytv.in/Aastha/index.m3u8
+
+#EXTINF:-1 tvg-name="Sanskar Web TV" group-title="Spiritual",Sanskar Web TV (1080p)
+https://deatfcv3xdvi3.cloudfront.net/out/v1/7a43dd2f64e34ec28da1b4bd6923251a/index.m3u8
+
+#EXTINF:-1 tvg-name="Sanskar TV" group-title="Spiritual",Sanskar TV (1080p)
+https://d26idhjf0y1p2g.cloudfront.net/out/v1/cd66dd25b9774cb29943bab54bbf3e2f/index.m3u8
+
+#EXTINF:-1 tvg-name="Satsang TV" group-title="Spiritual",Satsang TV (1080p)
+https://d2vfwvjxwtwq1t.cloudfront.net/out/v1/6b24239d5517495b986e7705490c6e65/index.m3u8
+
+#EXTINF:-1 tvg-name="Satsang Web TV" group-title="Spiritual",Satsang Web TV (1080p)
+https://d1ji7e9jbzm5g8.cloudfront.net/out/v1/769f22f64d80442889306b9c4abea63c/index.m3u8
+
+#EXTINF:-1 tvg-name="DD National" group-title="General",DD National
+https://mumbai-edge.smartplaytv.in/DDNational/index.m3u8
+
+#EXTINF:-1 tvg-name="DW" group-title="News",DW
+https://mumbai-edge.smartplaytv.in/DW/index.m3u8
